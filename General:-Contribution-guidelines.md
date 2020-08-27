@@ -1,0 +1,1 @@
+See https://github.com/neuropoly/spinalcordtoolbox/blob/master/CONTRIBUTING.rst
