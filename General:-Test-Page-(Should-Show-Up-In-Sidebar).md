@@ -1,1 +1,1 @@
-After creating this page, it should be automatically added to the sidebar using the GitHub Action.
+After creating this page, it should be automatically added to the sidebar using the GitHub Action. EDIT: It works!
