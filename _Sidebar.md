@@ -4,6 +4,7 @@
     * [Contribution guidelines](./General%3A-Contribution-guidelines)
     * [Documentation](./General%3A-Documentation)
     * [Sourceforge](./General%3A-Sourceforge)
+    * [Test Page (Should Show Up In Sidebar)](./General%3A-Test-Page-(Should-Show-Up-In-Sidebar))
     * [Testing](./General%3A-Testing)
     * [Versioning](./General%3A-Versioning)
   * [Programming](./Programming)
